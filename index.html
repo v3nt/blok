@@ -212,7 +212,7 @@ body.locked{overflow:hidden}
 </style></head><body>
 <div id="topbar"><h1>Class schedule</h1><button id="mnu" type="button" aria-label="Filters and details" aria-expanded="false" aria-controls="drawer">&#9776;</button><nav class="dnav" aria-label="Jump to a day"></nav><button type="button" class="tbm">To book</button></div>
 <header><button type="button" class="tbm">To book</button><h1>Class schedule — BLOK<span id="upd"></span></h1>
-<p class="sub"><a href="https://classpass.com/studios/blok-clapton-london" target="_blank" rel="noopener">Clapton</a> &amp; <a href="https://classpass.com/studios/blok-shoreditch-london" target="_blank" rel="noopener">Shoreditch</a> · 30 Nov – 13 Dec 2026 · 1843 classes · auto-updated every 2 hours · refreshed Mon 30 Nov 2026, 06:58 GMT</p>
+<p class="sub"><a href="https://classpass.com/studios/blok-clapton-london" target="_blank" rel="noopener">Clapton</a> &amp; <a href="https://classpass.com/studios/blok-shoreditch-london" target="_blank" rel="noopener">Shoreditch</a> · 30 Nov – 13 Dec 2026 · 1843 classes · auto-updated every 2 hours · refreshed Mon 30 Nov 2026, 07:28 GMT</p>
 <div id="lg"></div></header>
 <div class="bar" id="filters">
 <div class="grp"><h3>Locations <label class="all"><input type="checkbox" id="allLoc" checked> all</label></h3><div class="row locs" id="locs"></div></div>
@@ -565,7 +565,7 @@ function addRow(tb,r,cur){
  var d=DESC[r[4]]||'';
  var fk=r[10]+'|'+r[4], fav=favs.indexOf(fk)>-1;
  tr.insertCell().outerHTML='<td><span class="pill'+(d?' hasd':'')+'" style="background:'+PC[r[4]]+'"'
-  +(d?' tabindex="0" data-desc="'+d.split('"').join('&quot;')+'"':'')+'>'+r[4]+'</span>'+(FOCUS[r[4]]==='Legs'?'<span class="legsb" title="Works the legs">LEGS</span>':'')+(TYPES[r[4]]?'<span class="typ">'+TYPES[r[4]]+'</span>':'')
+  +(d?' tabindex="0" data-desc="'+d.split('"').join('&quot;')+'"':'')+'>'+r[4]+'</span>'+(TYPES[r[4]]?'<span class="typ">'+TYPES[r[4]]+'</span>':'')
   +'<button type="button" class="star rstar" data-fk="'+fk.split('"').join('&quot;')+'"'
   +' aria-pressed="'+(fav?'true':'false')+'" title="'+(fav?'Unfavourite ':'Favourite ')
   +r[4].split('"').join('&quot;')+'">'+(fav?'\u2605':'\u2606')+'</button></td>';
